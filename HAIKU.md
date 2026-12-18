@@ -1,6 +1,6 @@
 # Lunduke City 2 on Haiku
 
-Lunduke City 2 is Bryan Lunduke's city builder (see [README.md](README.md)).
+Lunduke City 2 is Bryan Lunduke's city builder (see [README-upstream.md](README-upstream.md)).
 This branch adds a small Haiku port: it builds for Haiku x86_64 and for
 Beacon, a Haiku-based system for RISC-V boards (riscv64). The game itself is
 unchanged. The platform code sits behind `#ifdef __HAIKU__` or Meson
